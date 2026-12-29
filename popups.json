@@ -15,21 +15,20 @@
     "cta_href": "#contact",
     "fine_print": ""
   },
-
   "popup2": {
     "enabled": true,
     "delay_ms": 120000,
     "eyebrow": "⚡ Marketplace Co-sell Activation · Open now",
     "headline": "Marketplace Co-sell Activation —",
     "headline_em": "let's build your co-sell pipeline.",
-    "body": "Our Marketplace Co-sell Activation service covers the full co-sell journey — co-sell partner identification, managed outreach, and up to 3 signed co-sell agreements — across AWS, Azure, and GCP. Open to ISVs and Channel Partners alike.",
+    "body": "Our paid Marketplace Co-sell Activation service delivers a report with your 5 best-fit partners in your chosen region, then works to secure 3 signed LOIs. Open to ISVs and Channel Partners.",
     "price": "US$15,000",
-    "price_note": "Full service · Co-sell partner identification + Outreach + up to 3 co-sell agreements",
+    "price_note": "Paid service · Partner report + managed outreach targeting 3 signed LOIs",
     "perks": [
       "Open to ISVs and Channel Partners — whoever needs the right co-sell motion on marketplace",
       "AI-powered co-sell partner identification — marketplace-active, signal-verified, ranked by fit",
       "Managed outreach — every co-sell conversation handled by our team",
-      "Up to 3 signed co-sell agreements — structured and facilitated by Globus Edge",
+      "Work to secure 3 signed LOIs — signing depends on the partners involved",
       "20+ years of enterprise channel relationships across AWS, Azure, and GCP"
     ],
     "cta_label": "Secure Your Spot — Tell Us About You →",
