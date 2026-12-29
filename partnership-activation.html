@@ -867,7 +867,7 @@ function paSubmitForm() {
       console.log('Success — showing thank you message');
       var form = document.getElementById('pa-contact-form');
       var success = document.getElementById('pa-success');
-      if (form) form.style.cssText = 'display:none !important;';
+      if (form && success) form.after(success); if (form) form.style.cssText = 'display:none !important;';
       if (success) success.style.cssText = 'display:block !important;';
       if (typeof gtag !== 'undefined') {
         gtag('event', 'form_submit', { event_category: 'contact', event_label: 'partnership_activation_enquiry' });
